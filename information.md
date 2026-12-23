@@ -21,10 +21,10 @@ AI/ML Engineer, 4Way Technologies (Nov 2025 – Nov 2026)
 
 Projects
 TracePilot – Multi-Agent SRE Triage & Eval System | Source Code: https://github.com/Parth-Srivastava-bithub/tracepilot
-Python, Google ADK, Gemini API, FastAPI, Pydantic, RAG, LLM-as-a-Judge, Pytest, Docker, GCP
-• Built a multi-agent SRE triage system using Google ADK (ParallelAgent and LlmAgent) to investigate production alerts across application logs, service metrics, and runbooks, generating structured root-cause analysis reports.
-• Developed a FastAPI backend with human approval workflows and audit tracking, automating read-only diagnostics while requiring approval for critical actions such as restarts, rollbacks, and scaling.
-• Created an automated 4-metric LLM evaluation framework across 30+ incident scenarios to assess agent accuracy, tool execution, citation reliability, latency, and cost; added Pytest coverage and deployed the system on GCP.
+Python, Google ADK, Groq/OpenAI/Gemini (LiteLLM), FastAPI, React, Pydantic, Docker, Pytest, GCP
+• Built a multi-agent SRE triage system using Google ADK (ParallelAgent, SequentialAgent, LlmAgent) with a Groq → OpenAI → Gemini fallback chain and live Docker Socket integration (logs, stack traces, CPU/RAM stats, health checks) to diagnose production containers on GCP with zero app-code changes.
+• Developed a FastAPI backend and React diagnostic dashboard (BYOK model selector + per-provider API key support) with Human-in-the-Loop (HITL) approval gates, deterministic citation verification, and audit logging—auto-running safe diagnostics while gating critical container restarts/rollbacks behind human approval.
+• Created a 36-scenario, 4-metric LLM evaluation suite (Tool Trajectory, LLM-as-a-Judge RCA, deterministic Grounding Check, Latency/Cost) achieving 100% tool trajectory, 100% category match (36/36), 93.6% RCA accuracy, and 95% citation grounding (P95 6.88s), backed by 28 Pytest tests and multi-stage Docker deployment on GCP.
 
 Modeva – Multi-Cloud GPU Orchestrator | Live: https://app.34-47-207-124.sslip.io/ | Source Code: https://github.com/Parth-Srivastava-bithub/GPU_AGGREGATOR
 Python, FastAPI, PostgreSQL, MongoDB Atlas, GCP, Docker Compose, LangChain, Groq, SSE, AES-256-GCM, PyJWT
